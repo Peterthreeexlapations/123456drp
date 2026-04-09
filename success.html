@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Order Confirmed — drip apparel</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page" style="text-align:center">
+      <h1>THANK YOU</h1>
+      <p>Your order is confirmed. A receipt has been sent to your email.</p>
+      <p style="margin-top:24px"><a class="btn dark" href="index.html">KEEP SHOPPING</a></p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="./data.js"></script>
+  <script src="./site.js"></script>
+  <script>
+    // Clear the cart after a successful checkout
+    localStorage.removeItem("cart");
+  </script>
+</body>
+</html>
